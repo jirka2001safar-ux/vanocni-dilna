@@ -6,5 +6,6 @@ class Program
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Console.WriteLine("Veselé Vánoce!");
+        Console.WriteLine();
     }
 }
