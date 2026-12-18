@@ -10,6 +10,7 @@ class Program
         List<string> seznamDarku = new List<string>();
         NacteniDarku(seznamDarku);
         VypisDarku(seznamDarku);
+        PocetDarku(seznamDarku);
     }
 
     static void NacteniDarku(List<string> seznamDarku)
@@ -41,5 +42,12 @@ class Program
         {
             Console.WriteLine($"{i + 1}. darek: {seznamDarku[i]}");
         }
+    }
+
+    static void PocetDarku(List<string> seznamDarku)
+    {
+        int pocetDarku = seznamDarku.Count;
+        Console.WriteLine($"\nPocet vasich darku: {pocetDarku}");
+        Console.ReadLine();
     }
 }
