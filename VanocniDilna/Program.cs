@@ -48,6 +48,7 @@ class Program
     {
         int pocetDarku = seznamDarku.Count;
         Console.WriteLine($"\nPocet vasich darku: {pocetDarku}");
+        Console.Write("Zmacknete libovolnou klavesu pro ukonceni!");
         Console.ReadLine();
     }
 }
