@@ -9,6 +9,7 @@ class Program
         Console.WriteLine();
         List<string> seznamDarku = new List<string>();
         NacteniDarku(seznamDarku);
+        VypisDarku(seznamDarku);
     }
 
     static void NacteniDarku(List<string> seznamDarku)
@@ -31,5 +32,14 @@ class Program
             count++;
         }
         Console.WriteLine("Konec pridavani darku!");
+    }
+
+    static void VypisDarku(List<string> seznamDarku)
+    {
+        Console.WriteLine("\nVsechny darky v seznamu: ");
+        for (int i = 0; i < seznamDarku.Count; i++)
+        {
+            Console.WriteLine($"{i + 1}. darek: {seznamDarku[i]}");
+        }
     }
 }
