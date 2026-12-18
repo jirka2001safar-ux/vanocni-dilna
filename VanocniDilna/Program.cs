@@ -7,5 +7,29 @@ class Program
         Console.OutputEncoding = System.Text.Encoding.UTF8;
         Console.WriteLine("Veselé Vánoce!");
         Console.WriteLine();
+        List<string> seznamDarku = new List<string>();
+        NacteniDarku(seznamDarku);
+    }
+
+    static void NacteniDarku(List<string> seznamDarku)
+    {
+        int count = 1;
+        bool prazdnyRadek = false;
+        while (!prazdnyRadek)
+        {
+            Console.Write($"Nactete nazev {count}. darku: ");
+            string nazevDarku = Console.ReadLine();
+            if (string.IsNullOrEmpty(nazevDarku))
+            {
+                prazdnyRadek = true;
+            }
+            else
+            {
+                seznamDarku.Add(nazevDarku);
+                Console.WriteLine("Byl uspesne pridan darek: " + nazevDarku);
+            }
+            count++;
+        }
+        Console.WriteLine("Konec pridavani darku!");
     }
 }
